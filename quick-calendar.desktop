@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Service
+Name=Quick Calendar
+Name[vi]=Tính nhanh và tra ngày
+Comment=Calculate percentages and dates with short Vietnamese queries
+Comment[vi]=Tính phần trăm và tra ngày bằng câu tiếng Việt ngắn
+Icon=view-calendar-day
+X-KDE-PluginInfo-Name=quick-calendar
+X-KDE-PluginInfo-EnabledByDefault=true
+X-Plasma-API=DBus
+X-Plasma-DBusRunner-Service=io.github.local.KRunnerQuickCalendar
+X-Plasma-DBusRunner-Path=/runner
+X-Plasma-Request-Actions-Once=true
+X-Plasma-Runner-Min-Letter-Count=3
+X-Plasma-Runner-Syntaxes=15% của 240,20/11,21/11/2026,thứ sáu tuần sau,còn mấy ngày tới 25/12,từ 21/11/2026 đến hôm nay,từ 21/11/2026 08:00 đến 28/11/2026 10:30,13/10/2026 âm lịch
+X-Plasma-Runner-Syntax-Descriptions=Tính phần trăm,Tra ngày trong năm nay,Tra thứ và ngày âm,Tra ngày theo thứ,Đếm ngày đến một mốc,Tính số ngày giữa hai mốc,Tính số ngày giờ và phút,Đổi ngày âm sang dương
