@@ -1,6 +1,8 @@
 # KRunner Quick Calendar
 
-[Xem video demo](demo.mp4) · Tra ngày và phép chia trong một truy vấn, tính khoảng thời gian và đổi lịch âm.
+Tra ngày và phép chia trong một truy vấn, tính khoảng thời gian và đổi lịch âm.
+
+https://github.com/user-attachments/assets/c4deb4dd-3e84-4f02-a3be-def28ea7174b
 
 Runner này cho phép tính nhanh và tra ngày bằng câu tiếng Việt ngắn ngay trong KRunner, trong khi calculator thường vẫn hoạt động. Nó hỗ trợ phần trăm, ngày trong năm, thứ, ngày tương đối, khoảng ngày có giờ, và đổi ngày âm trong phạm vi 1900–2100. [Logic runner](quick-calendar.py) và [khai báo cú pháp](quick-calendar.desktop)
 
